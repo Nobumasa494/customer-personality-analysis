@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# 不要なノートブック（学習用）
+写経.ipynb
+customer-segmentation-clustering.ipynb
+
+# ZIPファイル
+*.zip
+
+# HTMLレポート
+*.html
